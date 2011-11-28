@@ -1,19 +1,15 @@
-So you've been "hacking on fpGUI":start for a while, "fixed a few bugs":bugs in the master branch *and* "in a maintenance branch":branch, and now you're ready to take on a big feature in the fpGUI project. Yep, you're ready for a major fpGUI undertaking, and therefore your own branch.
-
-[start]working-with-git
-[bugs]contributing-a-bug-fix
-[branch]working-with-branches
+So you've been [hacking on fpGUI](https://github.com/bricoleurs/bricolage/wiki/working-with-git) for a while, [fixed a few bugs](contributing-a-bug-fix) in the master branch **and** [in a maintenance branch](working-with-branches), and now you're ready to take on a big feature in the fpGUI project. Yep, you're ready for a major fpGUI undertaking, and therefore your own branch.
 
 I'm assuming that you're using a recent version of Git, v1.7 or later. Now lets say your are working on a super cool reporting engine for fpGUI. This is how you would start.
 
     git checkout -b reporting master
     git push origin -u reporting
 
-The call to @git checkout -b@ creates the new branch from the "master" branch. The call to @git push@, meanwhile, pushes the new branch to your forked copy of the fpGUI repository on GitHub. The @-u@ option sets the local branch to track the remote branch.
+The call to `git checkout -b` creates the new branch from the "master" branch. The call to `git push`, meanwhile, pushes the new branch to your forked copy of the fpGUI repository on GitHub. The `-u` option sets the local branch to track the remote branch.
 
-Now you're set to work on your new branch like you would any other branch. You can do whatever you like in this branch, though we do recommend that you commit early and often and try to use a "good commit messages standard":messages to describe each commit. Push to your fork regularly, too.
+Now you're set to work on your new branch like you would any other branch. You can do whatever you like in this branch, though we do recommend that you commit early and often and try to use a [good commit messages standard][messages] to describe each commit. Push to your fork regularly, too.
 
-[messages]http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
+[messages]: http://tbaggery.com/2008/04/19/a-note-about-git-commit-messages.html
 
 Periodically, you'll want to pull changes down from the project repository upstream and merge them into your branch. Doing so is a cinch with Git. First, make sure that your "master" branch is up-to-date:
 
