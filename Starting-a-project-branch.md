@@ -1,6 +1,6 @@
 So you've been [hacking on fpGUI](https://github.com/bricoleurs/bricolage/wiki/working-with-git) for a while, [fixed a few bugs](contributing-a-bug-fix) in the master branch **and** [in a maintenance branch](working-with-branches), and now you're ready to take on a big feature in the fpGUI project. Yep, you're ready for a major fpGUI undertaking, and therefore your own branch.
 
-I'm assuming that you're using a recent version of Git, v1.7 or later. Now lets say your are working on a super cool reporting engine for fpGUI. This is how you would start.
+I'm assuming that you're using a recent version of Git, v1.7 or later. Now let's say that you are working on a super cool reporting engine for fpGUI. This is how you would start:
 
     git checkout -b reporting master
     git push origin -u reporting
