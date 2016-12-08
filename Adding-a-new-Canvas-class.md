@@ -45,6 +45,6 @@ When the painting is done the method *DoPutBufferToScreen* is called, but only f
 In the canvas destructor any remaining allocated implementation specific resources should be freed.
 
 ## Clipping
-With each child sharing a single surface clipping is a little more difficult. If a child widget sets a cliprect that is outside of it visible area it must be further clipped to prevent unwanted painting. For instance if a button is placed as a child outside the bounds, either partially or fully, of a panel it should not be draw outside of its parent. The protected method *TfpgCanvasBase.GetWidgetWindowRect* retrieves the valid area in toplevel coordinates of the visible area of a widget. It should be combined with the argument value of *DoSetClipRect* for the desired result.
+With each child sharing a single surface clipping is a little more difficult. If a child widget sets a cliprect that is outside of it's visible area it must be further clipped to prevent unwanted painting. For instance if a button is placed as a child overlapping the bounds of its parent, either partially or fully, it should not draw outside of its parent. The protected method *TfpgCanvasBase.GetWidgetWindowRect* retrieves the valid visible area in toplevel coordinates of the widget. It should be combined with the argument value of *DoSetClipRect* for the desired result.
 
 When DoClearCliprect is called a cliprect equal to *GetWidgetWindowRect* is still required for a non top level canvas.
